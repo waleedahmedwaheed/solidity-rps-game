@@ -1,0 +1,12 @@
+{
+"name": "solidity-rps-game",
+"version": "1.0.0",
+"scripts": {
+"compile": "hardhat compile",
+"deploy": "hardhat run scripts/deploy.js"
+},
+"devDependencies": {
+"hardhat": "^2.22.0",
+"@nomicfoundation/hardhat-toolbox": "^5.0.0"
+}
+}
